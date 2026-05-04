@@ -103,7 +103,8 @@ public enum MCVersion {
         // Attempt match for legacy Spigot format
         // git-Paper-496 (MC: 1.20.4)
         // 4352-Spigot-5eb8a94-55141ae (MC: 1.21.3)
-        Matcher matcher = Pattern.compile("\\(MC: (1\\.\\S+)\\)").matcher(serverVersion);
+        // 26.1.2-5-d61d8df (MC: 26.1.2)
+        Matcher matcher = Pattern.compile("\\(MC: (\\d+\\.[^\\s)]+)\\)").matcher(serverVersion);
         if (matcher.find()) {
             mcVersionSection = matcher.group(1);
             mcVersion = fromMcVersion(mcVersionSection);
