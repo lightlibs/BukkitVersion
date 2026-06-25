@@ -70,6 +70,7 @@ public enum MCVersion {
     v26_1 (BukkitVersion.v26_R1),
     v26_1_1 (BukkitVersion.v26_R2),
     v26_1_2 (BukkitVersion.v26_R3),
+    v26_2 (BukkitVersion.v26_R4),
     ;
 
     // Need to be generated, let's do it only once
