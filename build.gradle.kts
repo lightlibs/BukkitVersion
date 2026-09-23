@@ -10,7 +10,7 @@ java {
 }
 
 group = "com.tcoded.lightlibs"
-version = "0.0.22"
+version = "0.0.23"
 
 repositories {
     mavenCentral()
