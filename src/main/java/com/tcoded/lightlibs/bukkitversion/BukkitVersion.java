@@ -39,6 +39,7 @@ public enum BukkitVersion {
     v26_R3(() -> new MCVersion[] {MCVersion.v26_1_2}),
     v26_R4(() -> new MCVersion[] {MCVersion.v26_2}),
     v26_R5(() -> new MCVersion[] {MCVersion.v26_3}),
+    v26_R6(() -> new MCVersion[] {MCVersion.v26_4}),
     ;
 
     // Need to be generated, let's do it only once
